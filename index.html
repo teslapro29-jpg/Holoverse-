@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#04060b"><title>Holoverse Fluid</title>
+<style>
+:root{--bg:#04060b;--ink:#e8f1f7;--mute:#8ea3b3;--line:#ffffff1f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:13px/1.5 system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+video{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none}
+.hud{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:flex-end;justify-content:space-between;pointer-events:none}
+#info{white-space:pre-line;color:var(--mute);font-size:11px;background:#04060bb3;border:1px solid var(--line);border-radius:10px;padding:8px 10px;max-width:68%}
+button{pointer-events:auto;font:inherit;font-weight:600;color:var(--ink);background:#101a26;border:1px solid #ffffff38;border-radius:999px;padding:11px 18px}
+button:focus-visible{outline:2px solid #5ad7ff;outline-offset:2px}
+#msg{position:fixed;inset:0;display:none;place-items:center;padding:24px;text-align:center;white-space:pre-line;background:var(--bg);color:var(--mute)}
+</style></head><body>
+<canvas id="c"></canvas><video id="v" playsinline muted></video><div id="msg"></div>
+<div class="hud"><div id="info">Barmoq bilan suyuqlikni suring.</div><button id="hand">Qo‘l kamerasini yoqish</button></div>
+<script type="module" src="main.js"></script></body></html>
